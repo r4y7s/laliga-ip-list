@@ -1,12 +1,12 @@
 {
-  "lastChangeAt": "2026-11-28T17:36:44.000Z",
-  "lastChangeEpoch": 1795887404,
-  "isBlocked": true,
-  "state": "blocked",
+  "lastChangeAt": "2026-11-28T22:46:21.000Z",
+  "lastChangeEpoch": 1795905981,
+  "isBlocked": false,
+  "state": "unblocked",
   "observedState": "unblocked",
   "cloudflareBlockedIps": 0,
   "widelyBlockedIps": 0,
-  "feedLastUpdate": "2026-11-28T22:41:41.000Z",
-  "pendingState": "unblocked",
-  "pendingCount": 1
+  "feedLastUpdate": "2026-11-28T22:46:21.000Z",
+  "pendingState": null,
+  "pendingCount": 0
 }
